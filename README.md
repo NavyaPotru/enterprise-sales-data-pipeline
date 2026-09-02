@@ -46,3 +46,5 @@ Terraform → AWS
 8. **AWS Glue Workflow and EventBridge Scheduler** automate the daily pipeline execution.
 9. **CloudWatch and SNS** monitor failures and send alerts, while **GitHub Actions** runs automated tests.
 10. **Terraform** is used to manage the AWS infrastructure as code, making the pipeline easier to maintain and deploy.
+
+11. “The product is an enterprise sales analytics platform. The problem was that sales, customer, payment, product, and inventory data was spread across different systems, which made reporting slow and inconsistent. I built an AWS-based data pipeline using S3, Glue, PySpark, Redshift, and Power BI to clean, integrate, and prepare the data for analytics. I also automated and monitored the pipeline using EventBridge, CloudWatch, and SNS. The outcome was a reliable automated reporting solution with better data quality, faster reporting, and less manual work.”
